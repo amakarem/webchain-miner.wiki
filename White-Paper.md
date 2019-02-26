@@ -198,15 +198,14 @@ branches and request for merges into the main repository.
 ```
 # The protocol:
 
-Name: Webchain
-Consensus Mechanism: Modified CryptoNightV
-egalitarian PoW
-Base Reward: 50 WEB
-Era length: 100 000 blocks (~2 weeks)
-Block time: 10 seconds
-Smart Contract standard : ERC-20, ERC-
-Locked Premine: 350 000 000 WEB (20%)
-Max supply: 1 600 000 000 ~ 1 750 000 000 WEB
+<b>Name:</b> Webchain  
+<b>Consensus Mechanism:</b> Modified CryptoNightV egalitarian PoW  
+<b>Base Reward:</b> 50 WEB  
+<b>Era length:</b> 100 000 blocks (~2 weeks)  
+<b>Block time:</b> 10 seconds  
+<b>Smart Contract standard :</b> ERC-20, ERC-  
+<b>Locked Premine:</b> 350 000 000 WEB (20%)  
+<b>Max supply:</b> 1 600 000 000 ~ 1 750 000 000 WEB  
 
 ```
 CryptoNight^8 is referred to as:
