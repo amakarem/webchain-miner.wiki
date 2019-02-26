@@ -260,9 +260,10 @@ considering both the particular objectives of the project and ETC changes and up
 - IPFS
 - Compatibility with different blockchains
 - Improvements to mitigate differences between local and web mining
+
 More features to come:
 
-# - Sharding the Webchain network
+- Sharding the Webchain network
 
 
 # References
