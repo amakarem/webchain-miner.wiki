@@ -250,12 +250,16 @@ considering both the particular objectives of the project and ETC changes and up
 - Webchain explorer development
 - Miner for Webchain
 - Webchain network development
+
 2018 - 3rd Quarter:
+
 - Include Webchain on JavaScript mining services
 - GUI wallet
 - Sidechain prototype
     - Webchain mobile wallet
+
 2018 - 4th Quarter / 1st Quarter 2019
+
 - Supporting developers to build DApps on top of Webchain
 - IPFS
 - Compatibility with different blockchains
